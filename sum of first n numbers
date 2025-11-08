@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+   int sum=0,n;
+   cout<<"enter the limit till where you want to find sum:"<<endl;
+   cin>>n;
+   cout<<"************************************************"<<endl;
+   if (n>=0)
+   {for(int i=1;i<=n;i++)
+   {
+   	sum=sum+i;
+   }
+   cout<<"sum is:"<<sum;
+   }
+   else
+   cout<<"invalid input!";
+   
+    return 0;
+}
+
+   
